@@ -1,0 +1,22 @@
+* {
+    background-color: lightgray;
+}
+.box1 {
+    box-sizing: content-box;
+    background-color: aqua;
+    width: 700px;
+    height: 300px;
+    padding: 50px;
+    border: 30px solid black;
+    margin-bottom: 10px;
+}
+
+.box2 {
+    box-sizing: border-box;
+    background-color: red;
+    width: 700px;
+    height: 300px;
+    padding: 50px;
+    border: 30px solid black;
+    margin-top: 10px;
+}
