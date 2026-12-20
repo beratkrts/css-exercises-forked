@@ -1,21 +1,19 @@
-/* Add CSS Styling */
-
-.odd_number {
-    background-color: rgb(255, 167, 167);
-    font-family: Verdana, 'Dejavu Sans', sans-serif;
+.odd_number{
+    background-color: lightpink;
+    font-family: 'Verdana', 'DejaVu Sans', sans-serif;
 }
 
-#number_2 {
-    color: #0000ff;
+#number_2{
+    color: blue;
     font-size: 36px;
 }
 
-.odd_number.cooler {
+.cooler {
     font-size: 24px;
 }
 
 #number_4 {
-    background-color: hsl(120, 100%, 75%);
-    font-size: 24px;
     font-weight: bold;
+    background-color: lightgreen;
 }
+
